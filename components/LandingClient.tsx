@@ -208,6 +208,19 @@ export function LandingClient() {
             <span>plain text</span>
             <span className="text-gray-800">·</span>
             <span>portable</span>
+            {process.env.NEXT_PUBLIC_PRIVACY_POLICY_URL !== "false" && process.env.NEXT_PUBLIC_PRIVACY_POLICY_URL && (
+              <>
+                <span className="text-gray-800">·</span>
+                <a
+                  href={process.env.NEXT_PUBLIC_PRIVACY_POLICY_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-amber-400/70 hover:text-amber-400 transition-colors"
+                >
+                  privacy policy
+                </a>
+              </>
+            )}
           </span>
         </div>
       </section>

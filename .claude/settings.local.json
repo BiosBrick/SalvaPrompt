@@ -29,7 +29,10 @@
       "Bash(powershell -Command ' *)",
       "Bash(wsl --version)",
       "Bash(wsl bash *)",
-      "Bash(node -e *)"
+      "Bash(node -e *)",
+      "Bash(node make-zip.js)",
+      "Bash(dir .next /s /-c)",
+      "Bash(findstr \"bytes\")"
     ]
   }
 }
