@@ -17,7 +17,19 @@
       "Bash(curl -s -X POST https://bitbucket.org/site/oauth2/access_token -d \"grant_type=client_credentials&client_id=TVaCdLjMmpc9tgjrhE&client_secret=WUpnzJzDCLpRSGmYmHaJnya2Rpac7mKz\")",
       "Bash(node -e ' *)",
       "Bash(powershell -Command \"Get-Process node -ErrorAction SilentlyContinue | Stop-Process -Force\")",
-      "WebSearch"
+      "WebSearch",
+      "Bash(cp -r .next/static .next/standalone/.next/static)",
+      "Bash(cp -r public .next/standalone/public)",
+      "Bash(powershell -Command \"Compress-Archive -Path '.next/standalone/*' -DestinationPath '../salvaprompt-deploy.zip' -Force\")",
+      "Bash(node -e \"console.log\\(require\\('./node_modules/next/package.json'\\).version\\)\")",
+      "Bash(powershell -Command \"Compress-Archive -Path 'app','components','lib','types','next.config.js','package.json','tsconfig.json','tailwind.config.js','postcss.config.js','next-env.d.ts' -DestinationPath '../salvaprompt-source.zip' -Force\")",
+      "Bash(tar -czf ../salvaprompt-source.tar.gz app components lib types next.config.js package.json tsconfig.json tailwind.config.js postcss.config.js next-env.d.ts)",
+      "Bash(powershell -Command \"Compress-Archive -Path 'app','components','lib','types','next.config.js','package.json','tsconfig.json','tailwind.config.js','postcss.config.js','next-env.d.ts' -DestinationPath '../salvaprompt-deploy.zip' -Force\")",
+      "Bash(powershell -Command \"Compress-Archive -Path 'app','components','lib','types','next.config.js','package.json','tsconfig.json','tailwind.config.js','postcss.config.js','next-env.d.ts','server.js' -DestinationPath '../salvaprompt-deploy.zip' -Force\")",
+      "Bash(powershell -Command ' *)",
+      "Bash(wsl --version)",
+      "Bash(wsl bash *)",
+      "Bash(node -e *)"
     ]
   }
 }

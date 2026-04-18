@@ -5,11 +5,11 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start"
+    "start": "node server.js"
   },
   "dependencies": {
     "@octokit/rest": "^21.0.0",
-    "next": "^16.2.4",
+    "next": "^14.2.29",
     "next-auth": "^4.24.7",
     "react": "^18",
     "react-dom": "^18"
