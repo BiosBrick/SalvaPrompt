@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(npm run *)",
+      "Bash(openssl rand *)",
+      "Bash(taskkill /PID 29356 /F)",
+      "Bash(cmd.exe /c \"taskkill /PID 29356 /F\")",
+      "Bash(cmd.exe /c \"taskkill /F /PID 29356 && echo done\")",
+      "Bash(cmd.exe /c \"taskkill /F /IM node.exe 2>nul & echo killed\")",
+      "Bash(cmd.exe /c \"wmic process where ProcessId=29356 delete\")",
+      "Bash(cmd.exe /c \"netstat -ano | findstr :300\")",
+      "Bash(npx tsc *)",
+      "Bash(taskkill //F //IM node.exe)",
+      "Bash(curl -sI \"http://localhost:3000/api/auth/signin/bitbucket\")",
+      "Bash(curl -s -u \"TVaCdLjMmpc9tgjrhE:WUpnzJzDCLpRSGmYmHaJnya2Rpac7mKz\" -X POST https://bitbucket.org/site/oauth2/access_token -d grant_type=client_credentials)",
+      "Bash(curl -s -X POST https://bitbucket.org/site/oauth2/access_token -d \"grant_type=client_credentials&client_id=TVaCdLjMmpc9tgjrhE&client_secret=WUpnzJzDCLpRSGmYmHaJnya2Rpac7mKz\")",
+      "Bash(node -e ' *)",
+      "Bash(powershell -Command \"Get-Process node -ErrorAction SilentlyContinue | Stop-Process -Force\")",
+      "WebSearch"
+    ]
+  }
+}
