@@ -15,6 +15,9 @@ No database. No subscriptions. No vendor lock-in.
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-3178c6?style=flat-square&logo=typescript)](https://www.typescriptlang.org)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-3-38bdf8?style=flat-square&logo=tailwindcss)](https://tailwindcss.com)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green?style=flat-square)](./LICENSE)
+[![Website](https://img.shields.io/badge/website-salvaprompt.org-ff6b35?style=flat-square)](https://www.salvaprompt.org)
+
+🌐 **[www.salvaprompt.org](https://www.salvaprompt.org)**
 
 </div>
 
