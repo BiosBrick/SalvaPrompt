@@ -17,7 +17,6 @@ No database. No subscriptions. No vendor lock-in.
 [![License: MIT](https://img.shields.io/badge/License-MIT-green?style=flat-square)](./LICENSE)
 [![Website](https://img.shields.io/badge/website-salvaprompt.org-ff6b35?style=flat-square)](https://www.salvaprompt.org)
 
-🌐 **[www.salvaprompt.org](https://www.salvaprompt.org)**
 
 </div>
 
